@@ -1,0 +1,64 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+.opa{
+    width: 250px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.318);
+    text-align: center;
+   padding-bottom: 20px;
+}
+.qora{
+    background-color: rgba(0, 0, 0, 0.985);
+    text-align: center;
+    margin-bottom: 30px;
+}
+img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-top: 30px;
+ padding: 5px;
+ background-color: white;
+ position: relative;
+ top: 40px;
+
+ border: 3px solid black;
+}
+.aloqa{
+    margin-bottom: 20px;
+}
+.media{
+    margin-bottom: 20px;
+    
+}
+
+.media i{
+    margin: 50px;
+}
+.Malibu{
+    border-radius: 50px;
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 13px 17px;
+    margin: 0px 10px 10px ;
+
+}
+p{
+    margin: 0px 10px 10px  ;
+    margin-bottom: 20px;
+}
+p,a{
+    color: grey;
+}
+h3,h4{
+    padding: 0;
+    margin: 0;
+    margin: 20px ;
+}
